@@ -1,0 +1,17 @@
+[package]
+name = "idotmatrix-rust"
+version = "0.1.0"
+edition = "2024"
+description = "Minimal iDotMatrix BLE protocol, transport and CLI"
+
+[dependencies]
+anyhow = "1"
+btleplug = "0.13"
+clap = { version = "4", features = ["derive"] }
+crc32fast = "1"
+dbus = { version = "0.9", features = ["vendored"] }
+futures = "0.3"
+jiff = "1.1.1"
+png = "0.18"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time"] }
+uuid = "1"
